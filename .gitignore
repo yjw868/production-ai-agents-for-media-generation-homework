@@ -23,6 +23,10 @@ venv/
 .coverage
 htmlcov/
 
+# Generated outputs (keep final cards only)
+runs/
+!runs/christmas/final/
+!runs/christmas/final/*.jpg
 
 # Editor / OS
 .vscode/*

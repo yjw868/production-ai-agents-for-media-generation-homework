@@ -53,7 +53,20 @@ uv sync
 
    ```bash
    uv run wk1/add_greeting.py
-   uv run wk1/add_greeting.py "Happy Holidays, Anna!"
+   uv run wk1/add_greeting.py "Merry Chrismas"
+   ```
+
+   By default the output is a 768px JPG (quality 80, ~150 KB/card instead of
+   ~2 MB PNG). Override with:
+
+   | Option | Default | Effect |
+   | --- | --- | --- |
+   | `--format png\|jpg\|webp` | `jpg` | `png` is lossless but ~10× larger |
+   | `--quality 1-100` | `80` | jpg/webp quality (lower = smaller) |
+   | `--max-size PX` | `768` | downscale so the longest side ≤ PX; `0` keeps original size |
+
+   ```bash
+   uv run wk1/add_greeting.py --format png --max-size 0   # full-size lossless (~2 MB/card)
    ```
 
 ## Output
@@ -62,7 +75,7 @@ uv sync
 runs/christmas/
 ├── card-01.png … card-10.png   # raw generations
 ├── metrics.json                # timings and cost
-└── final/card-*.png            # cards with greeting banner
+└── final/card-*.{png,jpg,webp} # cards with greeting banner
 ```
 
 `runs/` is Git-ignored.
