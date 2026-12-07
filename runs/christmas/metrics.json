@@ -1,0 +1,23 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "size": "1024x1024",
+  "price_per_hour": 0.75,
+  "startup_s": 183.0,
+  "model_load_s": 407.6,
+  "generation_s": [
+    22.65,
+    2.62,
+    2.71,
+    6.4,
+    3.4,
+    10.32,
+    7.21,
+    5.27,
+    6.29,
+    3.05
+  ],
+  "median_generation_s": 5.78,
+  "fixed_cost_per_run_usd": 0.123,
+  "cost_per_asset_usd": 0.001205,
+  "projected_cost_per_asset_N1000_usd": 0.001328
+}
