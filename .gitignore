@@ -23,10 +23,12 @@ venv/
 .coverage
 htmlcov/
 
-# Generated outputs (keep final cards only)
+# Generated outputs (track final cards only, ignore raw generation)
 runs/
+!runs/christmas/
 !runs/christmas/final/
 !runs/christmas/final/*.jpg
+!runs/christmas/final/*.png
 
 # Editor / OS
 .vscode/*
