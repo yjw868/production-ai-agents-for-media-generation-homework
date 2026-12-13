@@ -35,3 +35,6 @@ runs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Week 2 notebook outputs (Endpoint/Job images, clips)
+wk2/out/
