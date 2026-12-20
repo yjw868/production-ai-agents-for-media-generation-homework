@@ -3,10 +3,15 @@ name = "media-gen-homework"
 version = "0.1.0"
 requires-python = ">=3.15"
 dependencies = [
+    "boto3>=1.45.5",
     "jupyter>=1.1.1",
     "nebius-serverless>=0.2.1,<0.3",
-    "pillow>=13.0.0",
+    "pillow>=13",
+    "pydantic>=2.7",
     "pydantic-ai>=2.81.0",
+    "pydantic-ai-slim[openai]>=2.70",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
+    "rich>=15.0.0",
+    "typer>=0.29.5",
 ]
