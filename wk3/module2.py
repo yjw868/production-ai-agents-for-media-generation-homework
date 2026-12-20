@@ -72,10 +72,16 @@ def live_judge() -> Agent:
         "type": "json_schema",
         "json_schema": {"name": "review", "schema": Review.model_json_schema()},
     }
+    # Gemma's chat template accepts only one system message. PromptedOutput would add the
+    # schema as a second one, so turn its template off and put the schema in the instructions.
+    schema_prompt = (
+        "Always respond with a JSON object that's compatible with this schema:\n\n"
+        + json.dumps(Review.model_json_schema())
+    )
     return Agent(
         judge_model(),
-        output_type=PromptedOutput(Review),
-        instructions=INSTRUCTIONS,
+        output_type=PromptedOutput(Review, template=False),
+        instructions=f"{INSTRUCTIONS}\n\n{schema_prompt}",
         model_settings={"temperature": 0, "extra_body": {"response_format": response_format}},
     )
 
