@@ -1,0 +1,104 @@
+{
+  "limits": {
+    "budget_usd": 1.5,
+    "deadline_min": 120,
+    "min_pass_rate": 0.4
+  },
+  "spot_usd_per_hour": 0.85,
+  "gpu_usd": 0.2171,
+  "judge_usd": 0.0043,
+  "jobs": {
+    "g1": {
+      "job_id": "aijob-e00kch9wv7acwskbaw",
+      "state": "CANCELLED",
+      "created": "2026-12-20T20:47:15.338402Z",
+      "finished": "2026-12-20T20:55:22.357852+00:00"
+    },
+    "g1-resume": {
+      "job_id": "aijob-e00xv3npb6g62zrbs8",
+      "state": "COMPLETED",
+      "created": "2026-12-20T20:55:28.758739Z",
+      "finished": "2026-12-20T21:02:41.187295+00:00"
+    }
+  },
+  "original_fingerprints": {
+    "k01": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/g1/cards/k01/illustration.png",
+      "sha256": "4ee5491bf5f0fbd035025f8f797a3f07a2e00bc4b248fd18b5ba09f2a621e84e",
+      "last_modified": "2026-12-20T20:53:40+00:00"
+    },
+    "k02": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/g1/cards/k02/illustration.png",
+      "sha256": "b3d03a4bb85e6e440dc8bb859defb434d224d920f0fc4a00469120aae1b9b550",
+      "last_modified": "2026-12-20T20:53:41+00:00"
+    },
+    "k03": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/g1/cards/k03/illustration.png",
+      "sha256": "a8bb01ef36899c477a625211f8f56ae4a813ad11643be0745066a1d88f566754",
+      "last_modified": "2026-12-20T20:53:42+00:00"
+    },
+    "k04": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/g1/cards/k04/illustration.png",
+      "sha256": "ba39d09ed6fb45907c265350441ce65b6561dc300b09fb78764be4816febdae0",
+      "last_modified": "2026-12-20T20:53:42+00:00"
+    },
+    "k05": {
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/g1/cards/k05/illustration.png",
+      "sha256": "a1c840cf4670c7248cc268b0d37276a348e0ac85f17921b919c8dc6f5759d02a",
+      "last_modified": "2026-12-20T20:53:43+00:00"
+    }
+  },
+  "originals_unchanged": true,
+  "verdicts": {
+    "k01": "RETRY",
+    "k02": "RETRY",
+    "k03": "PASS",
+    "k04": "RETRY",
+    "k05": "RETRY",
+    "k06": "RETRY",
+    "k07": "PASS",
+    "k08": "RETRY",
+    "k09": "RETRY",
+    "k10": "RETRY",
+    "k11": "PASS",
+    "k12": "RETRY",
+    "k13": "PASS",
+    "k14": "RETRY",
+    "k15": "PASS",
+    "k16": "PASS",
+    "k17": "RETRY",
+    "k18": "PASS",
+    "k19": "RETRY",
+    "k20": "RETRY",
+    "k21": "RETRY",
+    "k22": "PASS",
+    "k23": "PASS",
+    "k24": "RETRY",
+    "k25": "PASS",
+    "k26": "PASS",
+    "k27": "PASS",
+    "k28": "RETRY",
+    "k29": "RETRY",
+    "k30": "RETRY",
+    "k31": "PASS",
+    "k32": "RETRY",
+    "k33": "RETRY",
+    "k34": "RETRY",
+    "k35": "RETRY",
+    "k36": "RETRY",
+    "k37": "RETRY",
+    "k38": "RETRY",
+    "k39": "RETRY",
+    "k40": "PASS",
+    "k41": "RETRY",
+    "k42": "RETRY",
+    "k43": "RETRY",
+    "k44": "RETRY",
+    "k45": "RETRY",
+    "k46": "RETRY",
+    "k47": "RETRY",
+    "k48": "RETRY",
+    "k49": "RETRY",
+    "k50": "PASS"
+  }
+}
