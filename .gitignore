@@ -38,3 +38,8 @@ Thumbs.db
 
 # Week 2 notebook outputs (Endpoint/Job images, clips)
 wk2/out/
+
+wk3/runs/
+.env
+__pycache__/
+course/
